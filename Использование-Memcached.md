@@ -14,3 +14,4 @@
     my $st = $engine->LoadStylesheet($XSLT);
     $st->SetCacheKeyPrefix("prefix");
 
+При записи значения в Memcached устанавливается время жизни в 20 минут.
