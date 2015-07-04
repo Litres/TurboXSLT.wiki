@@ -12,7 +12,7 @@
 
 3. Вложенный элемент.
 
-        {a => {b => {c => "d"}}
+        {a => {b => {c => "d"}}}
         <a><b c="d' /></a>
 
 4. Массив.
@@ -20,10 +20,10 @@
         {a => ["b", "c"]}
         <a>b</a><a>c</a>
 
-Используется функция `TurboXSLT::CreateFromObject(root)`. Аргумент `root` задает имя корневого элемента.
+Используется функция `TurboXSLT::CreateXMLFromObject(root)`. Аргумент `root` задает имя корневого элемента.
 
 Пример:
 
     $engine = new TurboXSLT;
     my $object = {a => "b", c => {d => "e"}, f => ["1", "2"]};
-    my $document = $engine->CreateFromObject($object, "root");
+    my $document = $engine->CreateXMLFromObject($object, "root");
