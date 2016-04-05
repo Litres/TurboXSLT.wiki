@@ -13,3 +13,6 @@
 Итоговый ключ будет выглядеть так: `atype,5,0,test`. Если же мы не установим значение для такого аргумента, то ключ будет выглядеть так: `0,test`.
 
 Для сброса всех значений аргументов используется функция `ResetURLCodeParameters()`.
+
+    my $st = $engine->LoadStylesheet($XSLT);
+    $st->ResetURLCodeParameters();
