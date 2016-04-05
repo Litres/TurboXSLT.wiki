@@ -2,9 +2,9 @@
 
 Пример:
 
-    $engine = new TurboXSLT;
+    my $st = $engine->LoadStylesheet($XSLT);
     // название аргумента должно быть без префикса
-    $engine->AddURLCodeParameter("atype", "5");
+    $st->AddURLCodeParameter("atype", "5");
 
 Теперь в самой функции:
 
